@@ -14,7 +14,7 @@ export async function POST(request: NextRequest) {
     }
 
     // Konfigurasi transporter email
-    const transporter = nodemailer.createTransporter({
+    const transporter = nodemailer.createTransport({
       service: 'gmail',
       auth: {
         user: 'angel.erpexpress@gmail.com',
